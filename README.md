@@ -1,6 +1,8 @@
 # Serenity--AI-therapist-Product-Management
 An AI powered mental health and support agent for humans who cannot afford/access traditional therapy.
 
+Access the full notion document here : https://www.notion.so/Serenity-1dea7cacd62a80be9687e2f31e1553ce
+
 ## Vision:
 
 To provide every human with free, private, and reliable mental health support, accessible anytime, anywhere.
